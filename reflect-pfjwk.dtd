@@ -1,1 +1,3 @@
-<!ENTITY xxe SYSTEM "file:///opt/out/instance/server/default/data/pf.jwk">
+<!ENTITY % file SYSTEM "file:///opt/out/instance/server/default/data/pf.jwk">
+<!ENTITY % combine "<!ENTITY xxe '%file;'>">
+%combine;
