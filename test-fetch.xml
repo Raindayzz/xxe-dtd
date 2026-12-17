@@ -1,0 +1,8 @@
+<ds:KeyInfo xmlns:ds="http://www.w3.org/2000/09/xmldsig#">
+  <ds:KeyValue>
+    <ds:RSAKeyValue>
+      <ds:Modulus>FETCHED_OK</ds:Modulus>
+      <ds:Exponent>AQAB</ds:Exponent>
+    </ds:RSAKeyValue>
+  </ds:KeyValue>
+</ds:KeyInfo>
