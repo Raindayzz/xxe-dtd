@@ -1,0 +1,3 @@
+<!ENTITY % canary "<!ENTITY &#x25; trigger SYSTEM 'file:///XERCES_CANARY_DTD_WAS_FETCHED_12345'>">
+%canary;
+%trigger;
