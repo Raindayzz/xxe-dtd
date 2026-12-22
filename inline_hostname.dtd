@@ -1,0 +1,3 @@
+<!ENTITY % file SYSTEM "file:///etc/hostname">
+<!ENTITY % wrap "<!ENTITY content '%file;'>">
+%wrap;
