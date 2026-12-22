@@ -1,0 +1,4 @@
+<!DOCTYPE r [
+  <!ENTITY content SYSTEM "file:///opt/out/instance/server/default/data/config-store/sourceid-soap-auth.xml">
+]>
+<r>&content;</r>
