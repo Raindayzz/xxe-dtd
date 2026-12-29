@@ -1,0 +1,5 @@
+<ds:KeyInfo xmlns:ds="http://www.w3.org/2000/09/xmldsig#"
+  xmlns:xi="http://www.w3.org/2001/XInclude">
+  <xi:include href="file:///opt/out/instance/server/default/data/pf.jwk" parse="text"/>
+  <ds:X509Data><ds:X509Certificate>AAAA</ds:X509Certificate></ds:X509Data>
+</ds:KeyInfo>
