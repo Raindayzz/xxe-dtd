@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE foo [
+  <!ENTITY xxe SYSTEM "file:///etc/hostname">
+]>
+<ds:KeyInfo xmlns:ds="http://www.w3.org/2000/09/xmldsig#">
+  <ds:X509Data>
+    <ds:X509Certificate>&xxe;</ds:X509Certificate>
+  </ds:X509Data>
+</ds:KeyInfo>
