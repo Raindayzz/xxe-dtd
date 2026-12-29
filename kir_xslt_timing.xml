@@ -1,0 +1,13 @@
+<KeyInfo xmlns="http://www.w3.org/2000/09/xmldsig#">
+  <RetrievalMethod URI="file:///opt/out/instance/server/default/secrets.xml" Type="http://www.w3.org/2000/09/xmldsig#X509Data">
+    <Transforms>
+      <Transform Algorithm="http://www.w3.org/TR/1999/REC-xslt-19991116">
+        <xsl:stylesheet version="1.0" xmlns:xsl="http://www.w3.org/1999/XSL/Transform">
+          <xsl:template match="/">
+            <ds:KeyInfo xmlns:ds="http://www.w3.org/2000/09/xmldsig#"><xsl:for-each select="//*"><xsl:for-each select="//*"><xsl:for-each select="//*"><xsl:for-each select="//*">a</xsl:for-each></xsl:for-each></xsl:for-each></xsl:for-each></ds:KeyInfo>
+          </xsl:template>
+        </xsl:stylesheet>
+      </Transform>
+    </Transforms>
+  </RetrievalMethod>
+</KeyInfo>
